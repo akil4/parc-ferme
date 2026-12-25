@@ -1,0 +1,26 @@
+# Normalize all text files to LF in the repo and on checkout (Windows + Arch Linux)
+* text=auto eol=lf
+
+# Force LF on Linux/Unix scripts so they never fail with \r errors on Arch
+*.sh text eol=lf
+*.bash text eol=lf
+
+# Force CRLF only on Windows-specific scripts
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+
+# Explicitly mark binary assets so Git never corrupts them with line-ending conversion
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.ico binary
+*.pdf binary
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.eot binary
+*.zip binary
+*.tar.gz binary
