@@ -3,50 +3,56 @@ node_modules/
 .pnp
 .pnp.js
 
-# Environment variables & secrets (keep .env.example tracked)
+# Environment and local overrides
 .env
 .env.*
+*.local
 !.env.example
 
-# Build outputs (Vite, TypeScript, production frontend copied to backend)
+# Build output
 dist/
+dist-ssr/
 build/
 *.tsbuildinfo
 
-# Test & coverage outputs (Vitest, Jest, Node test runner, Playwright)
+# Tests and coverage
 coverage/
 test-results/
 playwright-report/
 blob-report/
 playwright/.cache/
 
-# Logs & caches
+# Logs and caches
 logs/
 *.log
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
+lerna-debug.log*
 .eslintcache
 .vite/
 .cache/
 
-# PostgreSQL / local DB dumps
+# Database dumps and local data
 *.sql.bak
 *.dump
 pgdata/
 
-# OS-generated files (Windows, Linux, macOS)
+# Operating system files
+.DS_Store
 Thumbs.db
 Desktop.ini
 $RECYCLE.BIN/
 *~
-.DS_Store
 
-# Editors & IDEs
+# Editors and IDEs
 .vscode/*
 !.vscode/extensions.json
 !.vscode/settings.json
 .idea/
-*.swp
-*.swo
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

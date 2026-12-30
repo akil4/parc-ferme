@@ -1,0 +1,153 @@
+{
+  "2024": {
+    "MotoGP": {
+      "Riders": [
+        { "position": 1, "name": "Jorge Martín", "points": 508 },
+        { "position": 2, "name": "Francesco Bagnaia", "points": 498 },
+        { "position": 3, "name": "Marc Márquez", "points": 392 }
+      ],
+      "Constructors": [
+        { "position": 1, "name": "Ducati", "points": 722 },
+        { "position": 2, "name": "KTM", "points": 327 },
+        { "position": 3, "name": "Aprilia", "points": 302 }
+      ],
+      "Teams": [
+        { "position": 1, "name": "Ducati Lenovo Team", "points": 884 },
+        { "position": 2, "name": "Prima Pramac Racing", "points": 681 },
+        { "position": 3, "name": "Gresini Racing MotoGP", "points": 565 }
+      ]
+    },
+    "Moto2": {
+      "Riders": [
+        { "position": 1, "name": "Ai Ogura", "points": 274 },
+        { "position": 2, "name": "Arón Canet", "points": 234 },
+        { "position": 3, "name": "Manuel González", "points": 195 }
+      ],
+      "Constructors": [
+        { "position": 1, "name": "Kalex", "points": 437 },
+        { "position": 2, "name": "Boscoscuro", "points": 389 },
+        { "position": 3, "name": "Forward", "points": 16 }
+      ],
+      "Teams": [
+        { "position": 1, "name": "MT Helmets – MSI", "points": 465 },
+        { "position": 2, "name": "Beta Tools SpeedUp", "points": 361 },
+        { "position": 3, "name": "OnlyFans American Racing", "points": 290 }
+      ]
+    },
+    "Moto3": {
+      "Riders": [
+        { "position": 1, "name": "David Alonso", "points": 421 },
+        { "position": 2, "name": "Daniel Holgado", "points": 256 },
+        { "position": 3, "name": "Collin Veijer", "points": 242 }
+      ],
+      "Constructors": [
+        { "position": 1, "name": "CFMoto", "points": 421 },
+        { "position": 2, "name": "KTM", "points": 333 },
+        { "position": 3, "name": "Honda", "points": 300 }
+      ],
+      "Teams": [
+        { "position": 1, "name": "CFMoto Gaviota Aspar Team", "points": 466 },
+        { "position": 2, "name": "MT Helmets – MSI", "points": 357 },
+        { "position": 3, "name": "Liqui Moly Husqvarna Intact GP", "points": 333 }
+      ]
+    }
+  },
+  "2025": {
+    "MotoGP": {
+      "Riders": [
+        { "position": 1, "name": "Marc Márquez", "points": 545 },
+        { "position": 2, "name": "Álex Márquez", "points": 467 },
+        { "position": 3, "name": "Marco Bezzecchi", "points": 353 }
+      ],
+      "Constructors": [
+        { "position": 1, "name": "Ducati", "points": 768 },
+        { "position": 2, "name": "Aprilia", "points": 418 },
+        { "position": 3, "name": "KTM", "points": 372 }
+      ],
+      "Teams": [
+        { "position": 1, "name": "Ducati Lenovo Team", "points": 835 },
+        { "position": 2, "name": "BK8 Gresini Racing MotoGP", "points": 681 },
+        { "position": 3, "name": "Pertamina Enduro VR46", "points": 493 }
+      ]
+    },
+    "Moto2": {
+      "Riders": [
+        { "position": 1, "name": "Diogo Moreira", "points": 286 },
+        { "position": 2, "name": "Manuel González", "points": 257 },
+        { "position": 3, "name": "Barry Baltus", "points": 232 }
+      ],
+      "Constructors": [
+        { "position": 1, "name": "Kalex", "points": 462 },
+        { "position": 2, "name": "Boscoscuro", "points": 318 },
+        { "position": 3, "name": "Forward", "points": 24 }
+      ],
+      "Teams": [
+        { "position": 1, "name": "Fantic Racing Lino Sonego", "points": 441 },
+        { "position": 2, "name": "Liqui Moly Dynavolt Intact GP", "points": 409 },
+        { "position": 3, "name": "Italtrans Racing Team", "points": 358 }
+      ]
+    },
+    "Moto3": {
+      "Riders": [
+        { "position": 1, "name": "José Antonio Rueda", "points": 365 },
+        { "position": 2, "name": "Ángel Piqueras", "points": 281 },
+        { "position": 3, "name": "Máximo Quiles", "points": 274 }
+      ],
+      "Constructors": [
+        { "position": 1, "name": "KTM", "points": 510 },
+        { "position": 2, "name": "Honda", "points": 275 }
+      ],
+      "Teams": [
+        { "position": 1, "name": "Red Bull KTM Ajo", "points": 498 },
+        { "position": 2, "name": "Frinsa – MT Helmets – MSI", "points": 412 },
+        { "position": 3, "name": "CFMoto Gaviota Aspar Team", "points": 396 }
+      ]
+    }
+  },
+  "2026": {
+    "MotoGP": {
+      "Riders": [
+        { "position": 1, "name": "Pedro Acosta", "points": 312 },
+        { "position": 2, "name": "Marc Márquez", "points": 298 },
+        { "position": 3, "name": "Francesco Bagnaia", "points": 275 }
+      ],
+      "Constructors": [
+        { "position": 1, "name": "Ducati", "points": 440 },
+        { "position": 2, "name": "KTM", "points": 395 },
+        { "position": 3, "name": "Aprilia", "points": 310 }
+      ],
+      "Teams": [
+        { "position": 1, "name": "Ducati Lenovo Team", "points": 573 },
+        { "position": 2, "name": "Red Bull KTM Factory Racing", "points": 488 },
+        { "position": 3, "name": "Aprilia Racing", "points": 421 }
+      ]
+    },
+    "Moto2": {
+      "Riders": [
+        { "position": 1, "name": "David Alonso", "points": 214 },
+        { "position": 2, "name": "Daniel Holgado", "points": 196 },
+        { "position": 3, "name": "Senna Agius", "points": 181 }
+      ],
+      "Constructors": [
+        { "position": 1, "name": "Kalex", "points": 350 },
+        { "position": 2, "name": "Boscoscuro", "points": 245 }
+      ],
+      "Teams": [
+        { "position": 1, "name": "CFMoto Inde Aspar Team", "points": 410 },
+        { "position": 2, "name": "Liqui Moly Dynavolt Intact GP", "points": 329 }
+      ]
+    },
+    "Moto3": {
+      "Riders": [
+        { "position": 1, "name": "Máximo Quiles", "points": 240 },
+        { "position": 2, "name": "Álvaro Carpe", "points": 219 },
+        { "position": 3, "name": "Guido Pini", "points": 188 }
+      ],
+      "Constructors": [
+        { "position": 1, "name": "KTM", "points": 365 },
+        { "position": 2, "name": "Honda", "points": 220 }
+      ],
+      "Teams": []
+    }
+  }
+}
